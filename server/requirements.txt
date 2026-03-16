@@ -1,0 +1,31 @@
+# Web Framework
+fastapi
+uvicorn[standard]
+python-multipart  # for file uploads
+
+# LangChain Core
+langchain
+langchain-community
+langchain-core
+
+# Hugging Face API (NO local models)
+langchain-huggingface
+huggingface-hub
+
+# Vector Store
+pinecone
+
+# PDF Parsing
+pypdf
+
+# Environment Variables
+python-dotenv
+
+# Utilities
+pydantic
+requests
+tqdm
+
+# Authentication
+pymongo[bson]
+bcrypt
